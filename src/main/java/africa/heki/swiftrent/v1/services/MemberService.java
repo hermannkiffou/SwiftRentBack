@@ -12,6 +12,7 @@ public interface MemberService {
     List<Member> getAllMembers();
 
     Member getMemberByEmail(String email);
+    
     Member getMemberByPhoneNumber(String phoneNumber);
     List<Member> getMembersByUpdate(Boolean updated);
     List<Member> getAdminMembers();
